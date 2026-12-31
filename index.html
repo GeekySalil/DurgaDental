@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
+
   <!-- ================= ULTRA-TARGETED LOCAL & "NEAR ME" SEO ================= -->
   <title>Durga Dental Clinic | Dentist in Shivpur, Varanasi</title>
   <meta name="description" content="Visit Dr. Amit Kumar at Durga Dental Clinic near Pushpraj Cinema, Shivpur, Varanasi, for root canals, dental implants, braces, extractions and dental care." />
@@ -17,11 +17,10 @@
   <meta name="geo.position" content="25.356910;82.949247" />
   <meta name="ICBM" content="25.356910, 82.949247" />
 
-  <!-- Dental favicon: inline fallback plus crawlable SVG in the website root. -->
+  <!-- Dental favicon -->
   <meta name="theme-color" content="#003782" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22b%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20stop-color%3D%22%23003782%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2344cbfb%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22url%28%23b%29%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M32%2018c-5-5-15-4-18%203-4%208%202%2016%204%2024%201%205%203%208%206%207%204-1%203-14%208-14s4%2013%208%2014c3%201%205-2%206-7%202-8%208-16%204-24-3-7-13-8-18-3Z%22%2F%3E%3C%2Fsvg%3E" />
-  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg" />
-  <link rel="preload" as="image" href="images/4.webp" fetchpriority="high" />
+  <link rel="icon" type="image/webp" href="images/logo-border.webp" />
+  <link rel="preload" as="image" href="images/2.webp" fetchpriority="high" />
 
   <!-- Open Graph / Facebook Meta Embeds -->
   <meta property="og:type" content="website" />
@@ -245,6 +244,22 @@
       background: rgba(255, 255, 255, 0.97);
       backdrop-filter: blur(18px);
     }
+    #main-nav > .nav-inner { height: 59px; padding-block: 0; }
+    .nav-brand-logo { display: block; width: auto; height: 100%; padding: 0; object-fit: contain; }
+    .footer-brand-logo { display: block; width: 46px; height: 46px; object-fit: contain; flex-shrink: 0; }
+    .logo-red-border { border: 2.2px solid #dc2626; border-radius: 50%; }
+    .nav-brand-logo.logo-red-border { border-width: 2.31px; }
+    .footer-link-groups {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+    @media (min-width: 768px) {
+      .footer-link-groups { display: contents; }
+    }
+    @media (min-width: 640px) {
+      #main-nav > .nav-inner { height: 63px; padding-block: 0; }
+    }
 
     html, body {
       width: 100%;
@@ -258,8 +273,78 @@
     }
     .hero-main { position: relative; }
     .hero-copy { gap: clamp(12px, 2vh, 26px); }
-    .doctor-thumbnail { width: 56px; height: 56px; }
+    .doctor-thumbnail { width: 80px; height: 80px; }
     .doctor-thumbnail img { object-position: center 28%; }
+    .clinic-image-caption { left: 4px; bottom: 4px; }
+    .doctor-feature-name { font-size: 13.2px; }
+    .doctor-feature-degree { font-size: 12.1px; }
+    .doctor-feature-meta { font-size: 11.55px; color: #475569; }
+    .doctor-feature-icon { font-size: 13.2px; }
+    .doctor-feature-copy { padding: 2px 6px; }
+    .doctor-icon-badge {
+      width: 36px;
+      height: 36px;
+      margin: 8px;
+      padding: 6px;
+      align-self: center;
+    }
+    .doctor-credentials {
+      padding: 1rem;
+      border: 1px solid #bae6fd;
+      border-radius: 1.25rem;
+      background: linear-gradient(135deg, rgba(240, 249, 255, 0.95), #ffffff);
+      text-align: left;
+    }
+    .doctor-credentials-heading {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: #003782;
+      font-size: 0.75rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .doctor-credentials-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.6rem;
+      margin-top: 0.75rem;
+    }
+    .doctor-credential {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.75rem;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.9rem;
+      background: #ffffff;
+      color: #334155;
+      font-size: 0.75rem;
+      font-weight: 700;
+      line-height: 1.5;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+    }
+    .doctor-credential-icon {
+      display: flex;
+      flex: 0 0 2rem;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 0.65rem;
+      background: #dbeafe;
+      color: #003782;
+    }
+    .doctor-credential-label {
+      display: block;
+      margin-bottom: 0.15rem;
+      color: #003782;
+      font-size: 0.65rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
     .doctor-portrait-frame {
       width: min(100%, 320px);
       aspect-ratio: 3 / 4;
@@ -274,7 +359,14 @@
     .skip-link:focus { transform: translateY(0); }
     :focus-visible { outline: 3px solid #0880a6; outline-offset: 3px; }
     @media (min-width: 640px) {
-      .doctor-thumbnail { width: 64px; height: 64px; }
+      .doctor-thumbnail { width: 88px; height: 88px; }
+      .doctor-feature-name { font-size: 15.4px; }
+      .doctor-feature-degree { font-size: 13.2px; }
+      .doctor-credentials-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .doctor-credential:first-child { grid-column: 1 / -1; }
+    }
+    @media (max-width: 639px) {
+      .doctor-icon-badge { display: none; }
     }
     @media (min-width: 1024px) {
       .hero-viewport-wrap { min-height: calc(100vh - 68px); min-height: calc(100svh - 68px); }
@@ -399,7 +491,16 @@
       box-shadow: 0 0 25px rgba(0, 55, 130, 0.35);
     }
 
+    @media (max-width: 1023px) {
+      .hero-media {
+        width: 105vw;
+        height: auto;
+        margin-left: calc(50% - 52.5vw);
+        aspect-ratio: 16 / 10.395;
+      }
+    }
     @media (max-width: 767px) {
+      .hero-slide img { object-position: center top; }
       #home h1 {
         font-size: clamp(2.2rem, 8.5vw, 2.9rem);
         line-height: 1.08;
@@ -412,25 +513,20 @@
 <body class="bg-gradient-to-br from-slate-50 via-sky-50/20 to-slate-100 text-slate-800 antialiased font-sans selection:bg-brandCyan selection:text-slate-900">
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <!-- ================= TOP READING PROGRESS BAR ================= -->
-  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-brandCyan via-brandNavy to-brandRed z-[1000] transition-all duration-150 w-0"></div>
-
   <!-- ================= 1. NAVBAR WITH CLEAN BRAND LOGO ================= -->
   <header
     id="main-nav"
     class="sticky top-0 z-[999] w-full shrink-0 glass-nav border-b border-slate-200/80 shadow-sm transition-all duration-300"
   >
-    <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-1.5 sm:py-2 flex items-center justify-between">
+    <div class="nav-inner max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
 
       <!-- Clinic Logo / Brand Link -->
       <a
         href="#home"
-        class="flex items-center gap-2.5 group"
+        class="h-full flex items-center gap-2.5 group"
         aria-label="Durga Dental Clinic Home"
       >
-        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-tr from-brandNavy to-brandCyan flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
-          <i class="fa-solid fa-tooth text-lg sm:text-xl"></i>
-        </div>
+        <img src="images/logo-border.webp" alt="" width="128" height="128" class="nav-brand-logo shrink-0 logo-red-border" decoding="async" />
         <div class="flex flex-col">
           <span class="text-base sm:text-lg font-black tracking-tight text-brandNavy uppercase leading-none">DURGA DENTAL CLINIC</span>
           <span class="text-[10px] sm:text-[11px] font-bold text-slate-500 uppercase tracking-wider mt-0.5">Oral &amp; Maxillofacial Care</span>
@@ -486,16 +582,16 @@
   <main id="main-content">
   <!-- ================= HERO VIEWPORT WRAPPER ================= -->
   <div class="hero-viewport-wrap w-full flex flex-col justify-between relative">
-    
+
     <!-- Background Grid Pattern -->
     <div class="absolute inset-0 pointer-events-none opacity-[0.25] bg-[linear-gradient(rgba(0,55,130,0.08)_1px,transparent_1px),linear-gradient(90deg,rgba(0,55,130,0.08)_1px,transparent_1px)] bg-[size:36px_36px]"></div>
 
     <!-- ================= 2. HERO MAIN CONTENT ================= -->
     <section id="home" aria-label="Durga Dental Clinic introduction" class="hero-main flex-1 w-full mx-auto px-4 sm:px-6 grid grid-cols-1 items-stretch gap-6 py-3">
-      
+
       <!-- Left Column -->
       <div class="hero-copy flex flex-col justify-evenly py-1 lg:py-2 z-10 min-w-0">
-        
+
         <!-- Top Badges -->
         <div class="flex flex-wrap items-center gap-2 pt-1 pb-1">
           <div class="inline-flex items-center gap-1.5 bg-blue-50 hover:bg-blue-100 border border-blue-300 text-brandNavy px-3 py-1 rounded-full text-[11px] sm:text-xs font-black tracking-wide shadow-sm shimmer-badge transition-transform hover:scale-105">
@@ -530,29 +626,25 @@
               <span>Book Appointment</span>
               <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
             </a>
-            <a href="tel:+919792460114" class="inline-flex items-center gap-2 bg-white hover:bg-sky-50 text-slate-800 hover:text-brandNavy border border-slate-300 hover:border-brandNavy px-4 sm:px-5 py-2.5 rounded-full font-bold text-xs sm:text-sm shadow-sm hover:shadow transition-all hover:scale-105">
-              <i class="fa-solid fa-phone text-brandNavy animate-pulse"></i>
-              <span>Call: 9792460114</span>
-            </a>
           </div>
         </div>
 
         <!-- Floating Doctor Feature Card & Address Pill -->
         <div class="space-y-2 pb-1 pt-2.5">
-          <div class="glass-card rounded-2xl shadow-xl flex items-center justify-between gap-3 max-w-lg border-l-4 border-l-brandNavy overflow-hidden p-3.5 sm:p-3 hover:shadow-2xl hover:border-brandCyan transition-all duration-300 group">
-            <div class="flex items-center gap-3">
+          <div class="glass-card rounded-2xl shadow-xl flex items-stretch gap-0 max-w-lg overflow-hidden hover:shadow-2xl hover:border-brandCyan transition-all duration-300 group">
+            <div class="flex min-w-0 flex-1 items-center gap-2 px-2">
               <!-- Square thumbnail: uses the same doctor photograph as the profile below. -->
-              <div class="doctor-thumbnail shrink-0 overflow-hidden rounded-xl border-2 border-white bg-blue-50 shadow-md">
-                <img src="images/8.webp" alt="Dr. Amit Kumar" width="64" height="64" decoding="async" class="w-full h-full object-cover" />
+              <div class="doctor-thumbnail shrink-0 overflow-hidden">
+                <img src="images/8.webp" alt="Dr. Amit Kumar" width="64" height="64" decoding="async" class="block w-full h-full object-cover" />
               </div>
-              <div>
-                <h2 class="text-xs sm:text-sm font-black text-brandNavy leading-tight group-hover:text-brandNavyLight transition-colors">Dr. AMIT KUMAR</h2>
-                <p class="text-[11px] sm:text-xs font-bold text-slate-800">BDS (Saraswati Dental College, Lucknow, 2006)</p>
-                <p class="text-[10px] text-slate-500 font-semibold">Oral &amp; Maxillofacial Specialist • UP Reg. 3717 • IDA Member</p>
+              <div class="doctor-feature-copy min-w-0">
+                <h2 class="doctor-feature-name font-black text-brandNavy leading-tight group-hover:text-brandNavyLight transition-colors">Dr. AMIT KUMAR</h2>
+                <p class="doctor-feature-degree font-bold text-slate-800">BDS (Saraswati Dental College, Lucknow, 2006)</p>
+                <p class="doctor-feature-meta font-semibold">Oral &amp; Maxillofacial Specialist • UP Reg. 3717 • C. Ortho</p>
               </div>
             </div>
-            <div class="w-8 h-8 rounded-xl border-2 border-brandNavy bg-blue-50 flex items-center justify-center text-brandNavy shrink-0 shadow-sm animate-pulse">
-              <i class="fa-solid fa-stethoscope text-xs"></i>
+            <div class="doctor-icon-badge rounded-xl border-2 border-brandNavy bg-blue-50 flex items-center justify-center text-brandNavy shrink-0 shadow-sm animate-pulse">
+              <i class="fa-solid fa-stethoscope doctor-feature-icon"></i>
             </div>
           </div>
 
@@ -566,34 +658,36 @@
       </div>
 
       <!-- Right Column: TOOTH-SHAPED CURVED SLIDESHOW -->
-      <div class="hero-media w-full h-[320px] sm:h-[400px] relative flex items-center justify-end overflow-hidden min-w-0">
-        
+      <div class="hero-media w-full relative flex items-center justify-end overflow-hidden min-w-0">
+
         <!-- Tooth-Shaped Organic Silhouette Container with Slideshow -->
         <div class="hero-image-frame relative w-full h-full overflow-hidden rounded-t-[3.5rem] md:rounded-t-[5rem] lg:rounded-t-none lg:rounded-l-[7rem] xl:rounded-l-[9rem] shadow-[-12px_0_30px_rgba(0,55,130,0.14)] border-t-4 lg:border-t-0 lg:border-l-[6px] border-white/90 bg-slate-900 group z-10">
-          
+
           <!-- Slide 1 -->
           <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100 z-10">
-            <img src="images/4.webp" alt="Durga Dental Clinic Modern Operatory Varanasi" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" fetchpriority="high" decoding="async" />
+            <img src="images/2.webp" alt="Durga Dental Clinic Modern Operatory Varanasi" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" fetchpriority="high" decoding="async" />
           </div>
 
           <!-- Slide 2 -->
-          <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0">
-            <img src="images/2.webp" alt="Painless Single-Sitting Root Canal Setup" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" fetchpriority="low" />
-          </div>
+
 
           <!-- Slide 3 -->
-          <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0">
-            <img src="images/12.webp" alt="Dental Diagnostic Setup Durga Dental Clinic" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" fetchpriority="low" />
-          </div>
 
           <!-- Slide 4 -->
           <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0">
-            <img src="images/5.webp" alt="Sterilized Consultation Area Durga Dental Clinic" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" fetchpriority="low" />
+            <img src="images/31.webp" alt="Sterilized Consultation Area Durga Dental Clinic" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" fetchpriority="low" />
+          </div>
+          <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0">
+            <img src="images/27.webp" alt="Dental Diagnostic Setup Durga Dental Clinic" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" fetchpriority="low" />
+          </div>
+
+          <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0">
+            <img src="images/4.png" alt="Painless Single-Sitting Root Canal Setup" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" fetchpriority="low" />
           </div>
 
           <!-- Slide 5 -->
           <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0">
-            <img src="images/6.webp" alt="Modern Dental Setup in Shivpur Varanasi" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" fetchpriority="low" />
+            <img src="images/5.webp" alt="Modern Dental Setup in Shivpur Varanasi" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" fetchpriority="low" />
           </div>
 
         </div>
@@ -606,44 +700,44 @@
     <div class="w-full bg-gradient-to-r from-darkBase via-brandNavy to-brandNavyDark py-2 sm:py-3 shadow-2xl z-20 border-t border-white/10 shrink-0">
       <div class="max-w-[1600px] mx-auto px-2 sm:px-6">
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-y-2 gap-x-1 sm:gap-4 items-center">
-          
-          <div class="flex items-center justify-center gap-2 sm:gap-3 px-2 border-r border-white/15">
+
+          <div class="flex min-w-0 items-center justify-start lg:justify-center gap-2 sm:gap-3 px-2 border-r border-white/15">
             <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 text-white shadow-inner">
               <i class="fa-solid fa-award text-xs sm:text-sm text-brandCyan"></i>
             </div>
             <div class="min-w-0">
-              <div class="text-sm sm:text-base xl:text-lg font-black text-white leading-none tracking-tight">20+ Years</div>
+              <div class="text-xs sm:text-base xl:text-lg font-black text-white leading-tight tracking-tight">20+ Years</div>
               <div class="text-[10px] sm:text-xs text-sky-100 font-medium mt-0.5 truncate">Clinical Experience</div>
             </div>
           </div>
 
-          <div class="flex items-center justify-center gap-2 sm:gap-3 px-2 lg:border-r border-white/15">
+          <div class="flex min-w-0 items-center justify-start lg:justify-center gap-2 sm:gap-3 px-2 lg:border-r border-white/15">
             <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 text-white shadow-inner">
               <i class="fa-solid fa-hand-holding-heart text-xs sm:text-sm text-brandCyan"></i>
             </div>
             <div class="min-w-0">
-              <div class="text-sm sm:text-base xl:text-lg font-black text-white leading-none tracking-tight">Comfort-Focused</div>
+              <div class="text-xs sm:text-base xl:text-lg font-black text-white leading-tight tracking-tight">Comfort-Focused</div>
               <div class="text-[10px] sm:text-xs text-sky-100 font-medium mt-0.5 truncate">Gentle Dental Care</div>
             </div>
           </div>
 
-          <div class="flex items-center justify-center gap-2 sm:gap-3 px-2 border-r border-white/15">
+          <div class="flex min-w-0 items-center justify-start lg:justify-center gap-2 sm:gap-3 px-2 border-r border-white/15">
             <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 text-white shadow-inner">
               <i class="fa-solid fa-star text-xs sm:text-sm text-amber-300"></i>
             </div>
             <div class="min-w-0">
-              <div class="text-sm sm:text-base xl:text-lg font-black text-white leading-none tracking-tight">5.0 Star Rating</div>
-              <div class="text-[10px] sm:text-xs text-sky-100 font-medium mt-0.5 truncate">Google Patient Reviews</div>
+              <div class="text-xs sm:text-base xl:text-lg font-black text-white leading-tight tracking-tight">5 Star Ratings</div>
+              <div class="text-[10px] sm:text-xs text-sky-100 font-medium mt-0.5 truncate">Google Reviews</div>
             </div>
           </div>
 
-          <div class="flex items-center justify-center gap-2 sm:gap-3 px-2">
+          <div class="flex min-w-0 items-center justify-start lg:justify-center gap-2 sm:gap-3 px-2">
             <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 text-white shadow-inner">
               <i class="fa-solid fa-calendar-check text-xs sm:text-sm text-brandCyan"></i>
             </div>
             <div class="min-w-0">
-              <div class="text-sm sm:text-base xl:text-lg font-black text-white leading-none tracking-tight">Open 6 Days</div>
-              <div class="text-[10px] sm:text-xs text-sky-100 font-medium mt-0.5 truncate">(Sun Morning • Thu Off)</div>
+              <div class="text-xs sm:text-base xl:text-lg font-black text-white leading-tight tracking-tight">Open Six Days</div>
+              <div class="text-[10px] sm:text-xs text-sky-100 font-medium mt-0.5 truncate">(Weekly Off: Thursday)</div>
             </div>
           </div>
 
@@ -656,9 +750,9 @@
   <!-- ================= 4. ABOUT US SECTION ================= -->
   <section id="about" class="py-20 bg-gradient-to-b from-[#f2fafd] via-[#e8f6fc] to-[#f4fafd] relative border-b border-sky-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        
+
         <!-- Left Content -->
         <div class="lg:col-span-7 space-y-6 reveal">
           <div class="inline-flex items-center gap-2 bg-blue-100 text-brandNavy border border-blue-300 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider shadow-sm">
@@ -694,7 +788,7 @@
           </div>
 
           <!-- Highlight Box -->
-          <div class="bg-white border-l-4 border-brandNavy rounded-xl p-5 shadow-md border border-slate-200/80">
+          <!-- <div class="bg-white border-l-4 border-brandNavy rounded-xl p-5 shadow-md border border-slate-200/80">
             <div class="flex items-start gap-4">
               <div class="w-11 h-11 rounded-xl bg-blue-50 text-brandNavy flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-heart-pulse text-xl"></i>
@@ -706,7 +800,7 @@
                 </p>
               </div>
             </div>
-          </div>
+          </div> -->
 
         </div>
 
@@ -724,7 +818,7 @@
                 decoding="async"
               />
               <!-- Subtle Clean Corner Badge -->
-              <div class="absolute bottom-4 left-4 z-10 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-full shadow-lg border border-slate-200">
+              <div class="clinic-image-caption absolute z-10 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-full shadow-lg border border-slate-200">
                 <span class="text-[11px] font-black text-brandNavy uppercase tracking-wider flex items-center gap-1.5">
                   <i class="fa-solid fa-shield-virus text-brandCyanDark"></i> 100% Sterilized Clinic
                 </span>
@@ -761,7 +855,7 @@
   <!-- ================= 5. SHORT, CRISP & MODERN DOCTOR SECTION ================= -->
   <section id="doctor" class="py-20 bg-gradient-to-b from-[#eaf4fb] via-[#e2f0f8] to-[#edf6fc] relative border-b border-blue-100 overflow-hidden">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      
+
       <!-- Section Tagline -->
       <div class="text-center max-w-xl mx-auto mb-10 reveal">
         <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brandNavy/10 text-brandNavy text-xs font-black uppercase tracking-wider mb-2">
@@ -776,7 +870,7 @@
       <!-- Responsive portrait card layout -->
       <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border-2 border-slate-200/90 reveal">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-          
+
           <!-- Doctor portrait: use a genuine vertical photograph if available. -->
           <div class="md:col-span-5 flex flex-col items-center min-w-0">
             <div class="doctor-portrait-frame rounded-3xl bg-gradient-to-tr from-brandNavy to-brandCyan p-1.5 shadow-xl">
@@ -797,26 +891,47 @@
               <span class="text-xs font-bold uppercase tracking-wider text-brandCyanDark">Oral and Maxillofacial Surgeon</span>
               <h3 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mt-0.5">Dr. Amit Kumar</h3>
               <p class="text-xs sm:text-sm font-extrabold text-brandNavy">BDS — Saraswati Dental College, Lucknow (2006)</p>
-              <p class="text-[11px] text-slate-500 font-bold mt-0.5">UP Dental Council Reg. No: 3717 (2006) • Member, Indian Dental Association (IDA)</p>
+              <p class="text-[11px] text-slate-500 font-bold mt-0.5">UP Dental Council Reg. No: 3717 (2006)</p>
             </div>
 
             <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
               Practicing since 2006 with <strong>20+ years of clinical experience</strong>, Dr. Amit Kumar brings unmatched expertise in Oral &amp; Maxillofacial surgery, painless root canals, prosthetics, and smile design. Trusted by entire families for his calm, polite, and reassuring bedside manner.
             </p>
 
+            <div class="doctor-credentials" aria-labelledby="doctor-credentials-heading">
+              <h4 id="doctor-credentials-heading" class="doctor-credentials-heading">
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                Advanced Training &amp; Credentials
+              </h4>
+              <ul class="doctor-credentials-grid">
+                <li class="doctor-credential">
+                  <span class="doctor-credential-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+                  <span><span class="doctor-credential-label">AIM Academy • Switzerland • Feb 2026</span>Master Course in Immediate Loading Implantology</span>
+                </li>
+                <li class="doctor-credential">
+                  <span class="doctor-credential-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></span>
+                  <span><span class="doctor-credential-label">Certificate Course</span>Orthodontics and Oral Surgery</span>
+                </li>
+                <li class="doctor-credential">
+                  <span class="doctor-credential-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
+                  <span><span class="doctor-credential-label">Currently Pursuing</span>Courses in Implant Dentistry</span>
+                </li>
+              </ul>
+            </div>
+
             <!-- 4 Crisp Specialty Pills -->
             <div class="flex flex-wrap gap-2 justify-center md:justify-start pt-1">
               <span class="px-3 py-1 bg-sky-50 text-brandCyanDark border border-sky-200 text-xs font-bold rounded-lg flex items-center gap-1.5">
                 <i class="fa-solid fa-hospital text-brandCyanDark"></i> Maxillofacial Surgery
               </span>
-              <span class="px-3 py-1 bg-blue-50 text-brandNavy border border-blue-200 text-xs font-bold rounded-lg flex items-center gap-1.5">
+              <!-- <span class="px-3 py-1 bg-blue-50 text-brandNavy border border-blue-200 text-xs font-bold rounded-lg flex items-center gap-1.5">
                 <i class="fa-solid fa-tooth text-brandNavy"></i> Painless RCT
-              </span>
+              </span> -->
               <span class="px-3 py-1 bg-sky-50 text-brandCyanDark border border-sky-200 text-xs font-bold rounded-lg flex items-center gap-1.5">
                 <i class="fa-solid fa-cubes-stacked text-brandCyanDark"></i> Dental Implants
               </span>
               <span class="px-3 py-1 bg-blue-50 text-brandNavy border border-blue-200 text-xs font-bold rounded-lg flex items-center gap-1.5">
-                <i class="fa-solid fa-face-smile text-brandNavy"></i> Ortho &amp; Smile Design
+                <i class="fa-solid fa-face-smile text-brandNavy"></i>C. Ortho &amp; Smile Expert
               </span>
             </div>
 
@@ -843,7 +958,7 @@
   <!-- ================= 6. DENTAL SERVICES SHOWCASE ================= -->
   <section id="services" class="py-24 bg-gradient-to-b from-[#f2fafd] via-[#e8f7fb] to-[#f4fafd] relative border-b border-sky-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto mb-16 reveal">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandNavy/10 text-brandNavy text-xs font-black uppercase tracking-wider mb-3">
@@ -1121,7 +1236,7 @@
     <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-brandNavy/40 rounded-full blur-[120px] pointer-events-none"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      
+
       <!-- Top Title with Stats Ribbon -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
         <div>
@@ -1146,7 +1261,7 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        
+
         <!-- Left Explainer Cards -->
         <div class="lg:col-span-5 space-y-5 reveal">
           <p class="text-slate-300 text-sm leading-relaxed">
@@ -1195,7 +1310,7 @@
 
           <div class="relative max-w-2xl mx-auto bg-slate-900/90 p-3 sm:p-4 rounded-3xl shadow-2xl border border-slate-700/80">
             <div class="relative w-full aspect-[4/3] sm:aspect-[16/10] overflow-hidden rounded-2xl select-none" id="twc-slider-container">
-              
+
               <!-- After Image -->
               <img src="images/t2.webp" alt="After Teeth Treatment Durga Dental Clinic" class="absolute inset-0 w-full h-full object-cover pointer-events-none" loading="lazy" decoding="async" fetchpriority="low" />
               <span class="absolute top-4 right-4 z-10 bg-brandNavy/90 backdrop-blur-sm text-white text-xs font-black px-3 py-1.5 rounded-md uppercase tracking-wider select-none shadow border border-brandCyan/40">
@@ -1231,7 +1346,7 @@
   <!-- ================= 8. CLINICAL FACILITIES & HYGIENE INFRASTRUCTURE ================= -->
   <section id="facilities" class="py-24 bg-gradient-to-b from-[#f0f8fd] via-[#e5f3fc] to-[#f2f9fe] relative border-b border-sky-100 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      
+
       <div class="text-center max-w-3xl mx-auto mb-16 reveal">
         <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandNavy/10 text-brandNavy text-xs font-black uppercase tracking-wider mb-2">
           <i class="fa-solid fa-shield-virus text-brandCyanDark"></i> Hospital-Grade Infrastructure
@@ -1247,7 +1362,7 @@
 
       <!-- Top Row: 2 Major Highlight Technology Stations -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
-        
+
         <!-- Station 1: Maxillofacial & Surgical Operatory Highlight -->
         <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-xl border-2 border-slate-200/80 hover:border-brandCyan transition-all duration-300 relative group reveal glow-cyan-hover">
           <div class="flex items-center justify-between mb-5">
@@ -1294,7 +1409,7 @@
 
       <!-- Bottom Row: 4 Precision Technical Nodes -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        
+
         <!-- Node 1: Digital X-Rays -->
         <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200 group reveal">
           <div class="w-11 h-11 rounded-xl bg-blue-50 text-brandNavy flex items-center justify-center text-xl mb-3.5 group-hover:scale-110 transition-transform">
@@ -1375,36 +1490,40 @@
 
       <!-- Responsive Gallery Carousel -->
       <div id="galleryContainer" class="relative w-full max-w-5xl mx-auto rounded-3xl overflow-hidden shadow-2xl bg-slate-900 border border-slate-800">
-        
+
         <div class="relative w-full h-[320px] sm:h-[440px] md:h-[520px] lg:h-[580px] overflow-hidden flex items-center bg-slate-950 select-none">
           <div id="galleryTrack" class="flex h-full w-full transition-transform duration-700 ease-in-out">
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/1.webp" alt="Durga Dental Clinic Modern Operatory Setup 1" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/1.webp" alt="Durga Dental Clinic gallery image 1" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/2.webp" alt="Consultation &amp; Dental Station" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/2.webp" alt="Durga Dental Clinic gallery image 2" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/3.webp" alt="Sterilized Treatment Area and Tools" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/3.webp" alt="Durga Dental Clinic gallery image 3" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/4.webp" alt="Patient Consultation Room" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/4.png" alt="Durga Dental Clinic gallery image 4" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/5.webp" alt="Hygienic Clean Treatment Setup" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/5.webp" alt="Durga Dental Clinic gallery image 5" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/6.webp" alt="Dental Station Equipment" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/6.webp" alt="Durga Dental Clinic gallery image 6" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/7.webp" alt="Sterilized Treatment Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/7.webp" alt="Durga Dental Clinic gallery image 7" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/8.jpg" alt="Durga Dental Clinic gallery image 8" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
@@ -1412,74 +1531,111 @@
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/9.webp" alt="Durga Dental Clinic Clean Chamber" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/9.webp" alt="Durga Dental Clinic gallery image 9" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/10.webp" alt="Advanced Operatory Chair" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/10.webp" alt="Durga Dental Clinic gallery image 10" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/11.webp" alt="Sterilized Consultation Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
-            </div>
-             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/12.webp" alt="Sterilized Treatment Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/11.webp" alt="Durga Dental Clinic gallery image 11" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/doctor.webp" alt="Patient Reception &amp; Waiting Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/12.webp" alt="Durga Dental Clinic gallery image 12" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/14.webp" alt="Durga Dental Clinic Clean Chamber" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/13.webp" alt="Durga Dental Clinic gallery image 13" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/15.webp" alt="Advanced Operatory Chair" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/14.webp" alt="Durga Dental Clinic gallery image 14" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/16.webp" alt="Sterilized Consultation Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
-            </div>
-
-             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/17.webp" alt="Sterilized Treatment Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/15.webp" alt="Durga Dental Clinic gallery image 15" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/18.webp" alt="Patient Reception &amp; Waiting Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/16.webp" alt="Durga Dental Clinic gallery image 16" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/19.webp" alt="Durga Dental Clinic Clean Chamber" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/17.webp" alt="Durga Dental Clinic gallery image 17" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/20.webp" alt="Advanced Operatory Chair" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/18.webp" alt="Durga Dental Clinic gallery image 18" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/21.webp" alt="Sterilized Consultation Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
-            </div>
-
-             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/25.webp" alt="Sterilized Treatment Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/19.webp" alt="Durga Dental Clinic gallery image 19" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/23.webp" alt="Patient Reception &amp; Waiting Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/20.webp" alt="Durga Dental Clinic gallery image 20" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/24.webp" alt="Durga Dental Clinic Clean Chamber" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/21.webp" alt="Durga Dental Clinic gallery image 21" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/22.webp" alt="Durga Dental Clinic gallery image 22" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/23.webp" alt="Durga Dental Clinic gallery image 23" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/24.webp" alt="Durga Dental Clinic gallery image 24" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/25.webp" alt="Durga Dental Clinic gallery image 25" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/26.webp" alt="Durga Dental Clinic gallery image 26" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/27.webp" alt="Durga Dental Clinic gallery image 27" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/28.webp" alt="Durga Dental Clinic gallery image 28" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/29.webp" alt="Durga Dental Clinic gallery image 29" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/30.png" alt="Durga Dental Clinic gallery image 30" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/31.webp" alt="Durga Dental Clinic gallery image 31" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/doctor.webp" alt="Portrait of Dr. Amit Kumar at Durga Dental Clinic" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+            </div>
+
+            <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
+              <img src="images/logo-border.webp" alt="Durga Dental Clinic logo" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
             <!-- <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/10.webp" alt="Advanced Operatory Chair" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/t1.webp" alt="Durga Dental Clinic gallery image t1" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div> -->
 
             <div class="min-w-full w-full h-full flex items-center justify-center p-3 sm:p-5 flex-shrink-0">
-              <img src="images/25.webp" alt="Sterilized Consultation Area" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
+              <img src="images/t2.webp" alt="Durga Dental Clinic gallery image t2" class="max-h-full max-w-full w-auto h-auto object-contain rounded-xl sm:rounded-2xl shadow-xl select-none" loading="lazy" decoding="async" fetchpriority="low">
             </div>
 
           </div>
@@ -1590,7 +1746,7 @@
     </div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-14 reveal">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-400/20 bg-sky-400/10 text-brandCyan text-[10px] sm:text-xs font-black uppercase tracking-[0.25em]">
           <i class="fa-solid fa-location-dot"></i> Catchment Neighborhoods
@@ -1609,7 +1765,7 @@
 
       <!-- 16 Local Catchment Hubs -->
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 reveal">
-        
+
         <div class="rounded-2xl p-4 bg-gradient-to-br from-slate-900 to-slate-800 border border-slate-700/80 shadow hover:border-brandCyan transition-all">
           <div class="flex items-center gap-3">
             <i class="fa-solid fa-location-dot text-brandCyan"></i>
@@ -1730,7 +1886,7 @@
   <!-- ================= 12. PATIENT ORAL HEALTH AWARENESS SECTION ================= -->
   <section id="awareness" class="py-24 bg-gradient-to-b from-[#f2fafd] via-[#e6f4fc] to-[#f4fafd] relative border-b border-blue-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto mb-16 reveal">
         <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100 text-brandNavy text-xs font-black uppercase tracking-wider mb-2">
@@ -1747,7 +1903,7 @@
 
       <!-- Myth vs Reality Grid -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
-        
+
         <!-- Awareness 1 -->
         <div class="bg-white rounded-3xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/90 reveal">
           <div class="flex items-center justify-between mb-4">
@@ -1831,7 +1987,7 @@
   <!-- ================= 13. ALL 11 GOOGLE REVIEWS ================= -->
   <section id="reviews" class="py-20 relative bg-gradient-to-b from-[#e8f6fb] via-[#def0f8] to-[#e6f4fa] border-b border-slate-200">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      
+
       <div class="reveal mb-10">
         <div class="inline-flex items-center gap-2 bg-white px-5 py-2 rounded-full shadow-md border border-slate-200 mb-4 animate-glow-pulse">
           <i class="fa-solid fa-heart-pulse text-xl text-brandNavy"></i>
@@ -1870,7 +2026,7 @@
   <!-- ================= 14. FREQUENTLY ASKED QUESTIONS ================= -->
   <section id="faq" class="py-20 bg-gradient-to-b from-[#f2fafd] via-[#e8f6fb] to-[#f0f8fd] relative border-b border-slate-200">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="text-center max-w-2xl mx-auto mb-14 reveal">
         <span class="text-xs font-black text-brandNavy uppercase tracking-widest block mb-2">Patient Helpdesk</span>
         <h2 class="text-3xl sm:text-4xl font-black text-slate-900">Frequently Asked Questions</h2>
@@ -1879,7 +2035,7 @@
       </div>
 
       <div class="space-y-4 reveal">
-        
+
         <!-- FAQ 1 -->
         <div class="border border-slate-200 bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
           <button class="faq-btn w-full p-5 text-left font-bold text-slate-800 flex justify-between items-center hover:text-brandNavy transition-colors" type="button" aria-expanded="false" aria-controls="faq-answer-1">
@@ -1968,7 +2124,7 @@
   <!-- ================= 15. CONTACT & DIRECT WHATSAPP APPOINTMENT ================= -->
   <section id="contact" class="py-20 bg-gradient-to-b from-[#e8f6fb] via-[#def0f8] to-[#ebf6fb] relative border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="text-center max-w-2xl mx-auto mb-16 reveal">
         <span class="text-xs font-black text-brandNavy uppercase tracking-widest block mb-2">Consult Today</span>
         <h2 class="text-3xl sm:text-4xl font-black text-slate-900">Schedule Your Dental Visit</h2>
@@ -1977,7 +2133,7 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
-        
+
         <!-- Left: Clinic Details -->
         <div class="lg:col-span-5 flex reveal">
           <div class="glass-card rounded-3xl p-8 sm:p-10 shadow-2xl border-l-4 border-l-brandNavy space-y-7 h-full w-full flex flex-col justify-between">
@@ -2180,15 +2336,13 @@
 
   <footer class="bg-slate-950 text-white pt-16 pb-24 sm:pb-12 border-t border-slate-800 relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
-        
+
         <!-- Brand Info -->
         <div class="lg:col-span-2 space-y-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brandNavy to-brandCyan flex items-center justify-center text-white shadow-md">
-              <i class="fa-solid fa-tooth text-lg"></i>
-            </div>
+            <img src="images/logo-border.webp" alt="Durga Dental Clinic logo" width="128" height="128" class="footer-brand-logo logo-red-border" decoding="async" />
             <div>
               <span class="text-lg font-black tracking-tight text-white uppercase block leading-none">DURGA DENTAL CLINIC</span>
               <span class="text-[10px] font-bold text-brandCyan uppercase tracking-wider">Oral &amp; Maxillofacial Care</span>
@@ -2215,31 +2369,33 @@
           </div>
         </div>
 
-        <!-- Quick Links -->
-        <div>
-          <h4 class="text-sm font-bold tracking-wider uppercase text-white mb-4">Quick Links</h4>
-          <ul class="space-y-2.5 text-xs text-slate-400">
-            <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
-            <li><a href="#about" class="hover:text-white transition-colors">About Clinic</a></li>
-            <li><a href="#doctor" class="hover:text-white transition-colors">Dr. Amit Kumar</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Clinical Treatments</a></li>
-            <li><a href="#gallery" class="hover:text-white transition-colors">Clinic Tour</a></li>
-            <li><a href="#reviews" class="hover:text-white transition-colors">Patient Reviews</a></li>
-            <li><a href="#contact" class="hover:text-white transition-colors">Contact &amp; Book</a></li>
-          </ul>
-        </div>
+        <div class="footer-link-groups">
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-sm font-bold tracking-wider uppercase text-white mb-4">Quick Links</h4>
+            <ul class="space-y-2.5 text-xs text-slate-400">
+              <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+              <li><a href="#about" class="hover:text-white transition-colors">About Clinic</a></li>
+              <li><a href="#doctor" class="hover:text-white transition-colors">Dr. Amit Kumar</a></li>
+              <li><a href="#services" class="hover:text-white transition-colors">Clinical Treatments</a></li>
+              <!-- <li><a href="#gallery" class="hover:text-white transition-colors">Clinic Tour</a></li> -->
+              <li><a href="#reviews" class="hover:text-white transition-colors">Patient Reviews</a></li>
+              <li><a href="#contact" class="hover:text-white transition-colors">Contact &amp; Book</a></li>
+            </ul>
+          </div>
 
-        <!-- Clinical Services -->
-        <div>
-          <h4 class="text-sm font-bold tracking-wider uppercase text-white mb-4">Treatments</h4>
-          <ul class="space-y-2.5 text-xs text-slate-400">
-            <li><a href="#services" class="hover:text-white transition-colors">Oral Maxillofacial Surgery</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Painless Root Canal (RCT)</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Dental Implants &amp; Dentures</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Crowns &amp; Fixed Bridges</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Braces &amp; Aligners</a></li>
-            <li><a href="#services" class="hover:text-white transition-colors">Teeth Whitening &amp; Scaling</a></li>
-          </ul>
+          <!-- Clinical Services -->
+          <div>
+            <h4 class="text-sm font-bold tracking-wider uppercase text-white mb-4">Treatments</h4>
+            <ul class="space-y-2.5 text-xs text-slate-400">
+              <li><a href="#services" class="hover:text-white transition-colors">Oral Maxillofacial Surgery</a></li>
+              <li><a href="#services" class="hover:text-white transition-colors">Painless Root Canal (RCT)</a></li>
+              <li><a href="#services" class="hover:text-white transition-colors">Dental Implants &amp; Dentures</a></li>
+              <li><a href="#services" class="hover:text-white transition-colors">Crowns &amp; Fixed Bridges</a></li>
+              <li><a href="#services" class="hover:text-white transition-colors">Braces &amp; Aligners</a></li>
+              <li><a href="#services" class="hover:text-white transition-colors">Teeth Whitening &amp; Scaling</a></li>
+            </ul>
+          </div>
         </div>
 
         <!-- Clinic Hours -->
@@ -2275,12 +2431,12 @@
   </footer>
 
   <!-- ================= 17. CIRCULAR FLOATING ACTION BUTTONS ================= -->
-  
-  <!-- Direct WhatsApp Button (Bottom Right) -->
-  <a href="https://wa.me/919792460114" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 group border-2 border-white" aria-label="Chat on WhatsApp">
-    <i class="fa-brands fa-whatsapp text-2xl"></i>
+
+  <!-- Direct Call Button (Bottom Right) -->
+  <a href="tel:+919792460114" class="fixed bottom-6 right-6 z-50 bg-brandNavy hover:bg-brandNavyDark text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 group border-2 border-white" aria-label="Call Durga Dental Clinic">
+    <i class="fa-solid fa-phone text-xl"></i>
     <span class="absolute right-16 bg-slate-900 text-white text-[11px] font-bold px-3 py-1 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-md pointer-events-none">
-      WhatsApp Booking
+      Call the clinic
     </span>
   </a>
 
@@ -2301,7 +2457,7 @@
 
     <!-- Chat Window Container -->
     <div id="durgaAiWindow" class="hidden absolute bottom-16 left-0 w-[calc(100vw-36px)] sm:w-[380px] bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden flex-col h-[500px] max-h-[80vh] transition-all duration-300 z-50">
-      
+
       <!-- Chat Header -->
       <div class="bg-gradient-to-r from-darkBase via-brandNavy to-brandNavyDark p-4 text-white flex items-center justify-between border-b-2 border-brandCyan shrink-0">
         <div class="flex items-center gap-3">
@@ -2399,8 +2555,7 @@
       const yearEl = document.getElementById('currentYear');
       if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-      // Scroll Progress & Back to Top Toggle
-      const progressBar = document.getElementById('scroll-progress');
+      // Back to Top Toggle
       const backToTopBtn = document.getElementById('backToTop');
       let ticking = false;
 
@@ -2408,10 +2563,6 @@
         if (!ticking) {
           window.requestAnimationFrame(() => {
             const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
-            if (progressBar) progressBar.style.width = scrolled + "%";
-
             if (backToTopBtn) {
               if (winScroll > 400) {
                 backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
@@ -2503,7 +2654,7 @@
         }
 
         function startGalleryAuto() {
-          if (!galleryAutoplay) galleryAutoplay = visibleAutoplay(galleryContainer, nextGallery, 3200);
+          if (!galleryAutoplay) galleryAutoplay = visibleAutoplay(galleryContainer, nextGallery, 2000);
           else galleryAutoplay.resume();
         }
 
@@ -2541,13 +2692,6 @@
           }
           startGalleryAuto();
         }, { passive: true });
-
-        galleryContainer.addEventListener('mouseenter', () => {
-          if (galleryAutoplay) galleryAutoplay.pause();
-        });
-        galleryContainer.addEventListener('mouseleave', () => {
-          startGalleryAuto();
-        });
 
         startGalleryAuto();
       }
